@@ -1,9 +1,36 @@
-import Image from 'next/image';
+import Hero from './components/Hero';
+import FxTicker from './components/FxTicker';
+import HowItWorks from './components/HowItWorks';
+import Features from './components/Features';
+import AboutSplit from './components/AboutSplit';
+import Security from './components/Security';
+import Faq from './components/Faq';
+import CtaBanner from './components/CtaBanner';
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-between p-24">
-      <h1>Filo Cash</h1>
-    </div>
+    <>
+      {/* Hook */}
+      <Hero />
+      <FxTicker />
+
+      {/* Value */}
+      <HowItWorks />
+
+      {/* Evidence — matches #features in the navbar */}
+      <Features />
+
+      {/* Story */}
+      <AboutSplit />
+
+      {/* Trust — matches #security in the navbar */}
+      <Security />
+
+      {/* Objection handling — matches #faq in the navbar */}
+      <Faq />
+
+      {/* Final CTA */}
+      <CtaBanner />
+    </>
   );
 }
